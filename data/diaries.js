@@ -1,0 +1,10 @@
+window.DIARIES=[
+{id:'d1',petId:'mimi',title:'咪咪今天主动吃完一整碗',category:'康复',date:'2026-06-02',image:'https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=900&q=80',summary:'食欲稳定是康复中的好信号。',content:'护理员记录到咪咪在固定时间主动进食，且饭后没有明显紧张表现。接下来会继续观察饮水和排便情况。'},
+{id:'d2',petId:'bai',title:'小白第一次在窗边睡着',category:'日常',date:'2026-06-03',image:'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80',summary:'信任从一次放松的小憩开始。',content:'小白今天选择在窗边停留很久，阳光让它放松下来。志愿者没有打扰，只记录下这段安静时刻。'},
+{id:'d3',petId:'huang',title:'阿黄回访：散步更从容了',category:'回访',date:'2026-06-04',image:'https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=900&q=80',summary:'新家庭坚持固定路线，阿黄进步明显。',content:'回访中了解到，阿黄已能在多数路口坐下等待。家人继续保持短时多次练习，它的兴奋程度明显下降。'},
+{id:'d4',petId:'juzi',title:'橘子的伤口观察记录',category:'康复',date:'2026-06-05',image:'https://images.unsplash.com/photo-1478098711619-5ab0b478d6e6?auto=format&fit=crop&w=900&q=80',summary:'绝育恢复进展良好。',content:'今日检查橘子的伤口干燥，无异常渗出。精神状态正常，晚间主动蹭手。'},
+{id:'d5',petId:'doubao',title:'豆包学会等玩具落地',category:'日常',date:'2026-06-06',image:'https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=900&q=80',summary:'小练习帮助幼犬更好地控制兴奋。',content:'豆包在玩具训练中能等待两秒再扑向玩具。训练时间不长，但对建立规则非常有帮助。'},
+{id:'d6',petId:'xiahei',title:'小黑皮肤护理后安睡',category:'康复',date:'2026-06-07',image:'https://images.unsplash.com/photo-1507146426996-ef05306b995a?auto=format&fit=crop&w=900&q=80',summary:'护理结束后，小黑在垫子上睡得很沉。',content:'药浴后小黑没有明显焦躁，皮肤红点较上周减少。护理员会继续记录饮食和抓挠频率。'},
+{id:'d7',petId:'lele',title:'乐乐回访：慢慢走也很开心',category:'回访',date:'2026-06-08',image:'https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=900&q=80',summary:'关节护理计划正在稳定执行。',content:'乐乐的新家庭调整了散步时长，并在休息区铺上防滑垫。回访照片里，它看起来很放松。'},
+{id:'d8',petId:'tangyuan',title:'汤圆发现了新纸箱',category:'日常',date:'2026-06-09',image:'https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?auto=format&fit=crop&w=900&q=80',summary:'玩耍让汤圆更快适应环境。',content:'新纸箱让汤圆探索了很久。它会躲进去观察环境，也会伸爪和玩具互动，是很好的减压方式。'}
+];
